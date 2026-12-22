@@ -12,14 +12,14 @@
 </p>
 
 <p align="center">
-  📍 Klaipėda, Lithuania &nbsp;·&nbsp; Building things from CAD to code
+  Building things from CAD to code
 </p>
 
 ---
 
 ### Hi, I'm Valdas 👋
 
-I'm an **exceptional engineer, designer, and developer** from Klaipėda, Lithuania.
+I'm an **exceptional engineer, designer, and developer**.
 I turn ideas into things that last — from the first sketch and 3D model to
 high-quality drawings, a manufacturable product, or a polished app.
 
@@ -58,7 +58,6 @@ More on my [GitHub profile](https://github.com/waldezas?tab=repositories).
 
 - 💻 **GitHub:** [@waldezas](https://github.com/waldezas)
 - 💼 **LinkedIn:** [Valdas Kulikajevas](https://www.linkedin.com/in/valdas-kulikajevas-61932976/)
-- 📍 **Location:** Klaipėda, Lithuania
 
 ---
 
