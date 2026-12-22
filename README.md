@@ -1,4 +1,4 @@
-### Hi, I'm Valdas Kulikajevas
+### Hi, I'm Valdas Kulikajevas 👋
 
 <p>
   <img src="https://img.shields.io/badge/ENGINEER-FF6B35?style=flat-square&logo=autodesk&logoColor=white" alt="Engineer" style="vertical-align: middle"/>
@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/DEVELOPER-3776AB?style=flat-square&logo=python&logoColor=white" alt="Developer" style="vertical-align: middle"/>
 </p>
 
-- 🛠️ I've been a mechanical design engineer for 14 years, still designing while integrating software engineering into the systems I build and new experimental projects with Python, JavaScript, and AI
+- 🛠️ I've been a mechanical design engineer for more than 14 years, still designing while integrating software engineering into the systems I build and new experimental projects with Python, JavaScript, and AI
 - 🗺️ Latest project — I built <a href="https://github.com/waldezas/sogravis-map" style="vertical-align: middle"><img src="https://img.shields.io/badge/SOGRAVIS%20MAP-181717?style=flat-square&logo=github&logoColor=white" alt="Sogravis Map" style="vertical-align: middle"/></a> — a local-first Python app that maps your music library by sound similarity
 - 🎮 Latest project — I built <a href="https://github.com/waldezas/acorn-rush-v2" style="vertical-align: middle"><img src="https://img.shields.io/badge/ACORN--RUSH%20V2-181717?style=flat-square&logo=github&logoColor=white" alt="Acorn-Rush V2" style="vertical-align: middle"/></a> — a browser typing game that helps kids learn the keyboard
 - 🚢 I designed cruise ship interiors at AROS Marine (World Asia, World America, Disney Adventure, Club Med 2) — <a href="https://www.youtube.com/watch?v=JVkU2QUjkVo" style="vertical-align: middle"><img src="https://img.shields.io/badge/YOUTUBE-C00000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTggNXYxNGwxMS03eiIvPjwvc3ZnPg%3D%3D" alt="YouTube" style="vertical-align: middle"/></a>
