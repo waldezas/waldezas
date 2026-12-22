@@ -12,7 +12,7 @@
 - 🚢 I designed cruise ship interiors at AROS Marine (World Asia, World America, Disney Adventure, Club Med 2) — <a href="https://www.youtube.com/watch?v=JVkU2QUjkVo" style="vertical-align: middle"><img src="https://img.shields.io/badge/YOUTUBE-C00000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTggNXYxNGwxMS03eiIvPjwvc3ZnPg%3D%3D" alt="YouTube" style="vertical-align: middle"/></a>
 - 🛳️ I engineered interiors at NIT Naval Interior Team (Costa)
 - 📐 I do freelance custom engineering & design — mechanical and structural design, manufacturing drawings, laser cutting layouts, and prototypes for clients
-- 🛥️ I developed skiffs — concept and engineering of boats made of special polymer (2020)
+- 🛥️ I developed skiffs — concept and engineering of boats made of special polymer and wood frames
 - ⚙️ I engineered a broad range of seafood machinery, conveyors, and automated gripper/pneumatic equipment — producing the manufacturing drawings for fabrication
 - 🪑 Earlier, I designed 250+ custom furniture pieces at METAWOOD (Michael Kors, Burberry, Zegna)
 - 🚗 I converted a conventional vehicle to an electric car — chassis design, strength analysis, and optimisation (university thesis)
