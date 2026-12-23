@@ -1,9 +1,19 @@
 ### Hi, I'm Valdas Kulikajevas 👋
 
 <p>
-  <img src="https://img.shields.io/badge/ENGINEER-FF6B35?style=flat-square&logo=autodesk&logoColor=white" alt="Engineer" style="vertical-align: middle"/>
-  <img src="https://img.shields.io/badge/DESIGNER-7C3AED?style=flat-square&logo=figma&logoColor=white" alt="Designer" style="vertical-align: middle"/>
-  <img src="https://img.shields.io/badge/DEVELOPER-3776AB?style=flat-square&logo=python&logoColor=white" alt="Developer" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/SOLIDWORKS-D42E12?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/AUTODESK%20INVENTOR-FF7A00?style=flat-square&logo=autodesk&logoColor=white" alt="Autodesk Inventor" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/AUTOCAD-E51050?style=flat-square&logo=autocad&logoColor=white" alt="AutoCAD" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/REVIT-0F77C2?style=flat-square&logo=autodeskrevit&logoColor=white" alt="Revit" style="vertical-align: middle"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML/CSS" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" style="vertical-align: middle"/>
+  <img src="https://img.shields.io/badge/AI%20ENGINEERING-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Engineering" style="vertical-align: middle"/>
 </p>
 
 - 🛠️ I've been a mechanical design engineer for more than 14 years, still designing while integrating software engineering into the systems I build and new experimental projects with Python, JavaScript, and AI
