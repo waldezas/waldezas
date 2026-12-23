@@ -8,12 +8,12 @@
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/AI%20ENGINEERING-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Engineering" style="vertical-align: middle"/>
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" style="vertical-align: middle"/>
   <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" style="vertical-align: middle"/>
   <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" style="vertical-align: middle"/>
   <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML/CSS" style="vertical-align: middle"/>
   <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" style="vertical-align: middle"/>
-  <img src="https://img.shields.io/badge/AI%20ENGINEERING-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Engineering" style="vertical-align: middle"/>
 </p>
 
 - 🛠️ I've been a mechanical design engineer for more than 14 years, still designing while integrating software engineering into the systems I build and new experimental projects with Python, JavaScript, and AI
